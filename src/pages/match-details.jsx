@@ -551,7 +551,7 @@ export const MatchDetails = () => {
 
         const targetIndex = deltaX < 0 ? matchIndex - 1 : matchIndex + 1;
         const targetMatch = data.matches[targetIndex];
-        if (targetMatch) navigate(`/matches/${targetMatch.id}`);
+        if (targetMatch) navigate(`/matches/${targetMatch.id}`, { replace: true });
     };
 
     if (!match) {

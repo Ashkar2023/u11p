@@ -2546,11 +2546,35 @@
             "teams": [
                 {
                     "teamId": 2,
-                    "captainPlayerId": 19
+                    "captainPlayerId": 19,
+                    "score": 7
                 },
                 {
                     "teamId": 3,
-                    "captainPlayerId": 33
+                    "captainPlayerId": 33,
+                    "score": 2
+                }
+            ],
+            "goals": [
+                {
+                    "teamId": 2,
+                    "playerId": 4,
+                    "count": 2
+                },
+                {
+                    "teamId": 2,
+                    "playerId": 27,
+                    "count": 3
+                },
+                {
+                    "teamId": 2,
+                    "playerId": 28,
+                    "count": 2
+                },
+                {
+                    "teamId": 3,
+                    "playerId": 14,
+                    "count": 2
                 }
             ],
             "lineup": [

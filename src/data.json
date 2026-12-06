@@ -18,6 +18,18 @@
             "name": "Maaman FC",
             "shortName": "MFC",
             "logo": "/mfc.png"
+        },
+        {
+            "id": 4,
+            "name": "Green",
+            "shortName": "GRN",
+            "logo": "/green.webp"
+        },
+        {
+            "id": 5,
+            "name": "Orange",
+            "shortName": "ORG",
+            "logo": "/orange.webp"
         }
     ],
     "players": [
@@ -2608,6 +2620,87 @@
                         40,
                         27,
                         28
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 25,
+            "date": "2026-12-05T15:30:00.000Z",
+            "teams": [
+                {
+                    "teamId": 5,
+                    "score": 2
+                },
+                {
+                    "teamId": 4,
+                    "score": 5
+                }
+            ],
+            "goals": [
+                {
+                    "teamId": 4,
+                    "playerId": 5,
+                    "count": 2
+                },
+                {
+                    "teamId": 4,
+                    "playerId": 14,
+                    "count": 1
+                },
+                {
+                    "teamId": 4,
+                    "playerId": 2,
+                    "count": 1
+                },
+                {
+                    "teamId": 4,
+                    "playerId": 22,
+                    "count": 1
+                },
+                {
+                    "teamId": 5,
+                    "playerId": 6,
+                    "count": 1,
+                    "penaltiesCount": 1
+                },
+                {
+                    "teamId": 5,
+                    "playerId": 10,
+                    "count": 1
+                }
+            ],
+            "lineup": [
+                {
+                    "teamId": 5,
+                    "playerIds": [
+                        18,
+                        13,
+                        8,
+                        39,
+                        29,
+                        6,
+                        11,
+                        1,
+                        10,
+                        12,
+                        25
+                    ]
+                },
+                {
+                    "teamId": 4,
+                    "playerIds": [
+                        37,
+                        33,
+                        19,
+                        38,
+                        26,
+                        4,
+                        5,
+                        15,
+                        2,
+                        14,
+                        22
                     ]
                 }
             ]

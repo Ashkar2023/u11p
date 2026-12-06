@@ -1,6 +1,17 @@
 export const LINEUP_SIZES = [11, 10, 9, 8, 7];
 export const LINEUP_STEPS = ["pool", "lineup"];
 
+export function getDefaultLineupTeamIds(teams) {
+    const preferredNames = ["green", "orange"];
+    const preferredIds = preferredNames.map((name) => teams.find((team) => team.name.toLocaleLowerCase() === name)?.id);
+
+    if (preferredIds.every((id) => id !== undefined) && preferredIds[0] !== preferredIds[1]) {
+        return preferredIds;
+    }
+
+    return teams.slice(0, 2).map((team) => team.id);
+}
+
 function parseIds(value) {
     if (!value) return [];
 
@@ -37,9 +48,7 @@ function uniqueVisibleIds(ids, visibleIds, usedIds = new Set()) {
 export function readLineupState(searchParams, players, teams) {
     const visibleIds = new Set(players.filter((player) => !player.hidden).map((player) => player.id));
     const usedIds = new Set();
-    const defaultTeamIds = teams.length >= 3
-        ? [teams[1].id, teams[2].id]
-        : teams.slice(0, 2).map((team) => team.id);
+    const defaultTeamIds = getDefaultLineupTeamIds(teams);
     const hasLegacyLineup = ["team1", "team2", "slots1", "slots2"].some((key) => searchParams.has(key));
     const legacyTeamIds = teams.slice(0, 2).map((team) => team.id);
     const requestedTeamIds = [Number(searchParams.get("teamAId")), Number(searchParams.get("teamBId"))];

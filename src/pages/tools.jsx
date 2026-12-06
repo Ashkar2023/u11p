@@ -28,6 +28,18 @@ function PosterIcon() {
     );
 }
 
+function CaptainsIcon() {
+    return (
+        <svg className="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <circle cx="8" cy="8" r="3" />
+            <circle cx="16" cy="8" r="3" />
+            <path d="M2.5 20v-1.5A4.5 4.5 0 0 1 7 14h2a4.5 4.5 0 0 1 4.5 4.5V20" />
+            <path d="M13 14h4a4.5 4.5 0 0 1 4.5 4.5V20" />
+            <path d="m12 2 .8 1.7 1.9.2-1.4 1.3.4 1.8L12 6l-1.7 1 .4-1.8-1.4-1.3 1.9-.2L12 2Z" />
+        </svg>
+    );
+}
+
 export function Tools() {
     return (
         <PageLayout>
@@ -38,6 +50,18 @@ export function Tools() {
                 </header>
 
                 <div className="space-y-3">
+                    <Link
+                        href="/tools/captains-draft"
+                        className="flex items-center gap-4 rounded-lg border border-white/10 bg-zinc-900/75 p-4 transition-colors hover:border-amber-400/50 hover:bg-zinc-900 focus-visible:outline-2 focus-visible:outline-amber-400"
+                    >
+                        <span className="text-emerald-400"><CaptainsIcon /></span>
+                        <span className="min-w-0 flex-1">
+                            <strong className="block text-sm font-semibold text-zinc-100">Captain&apos;s Draft</strong>
+                            <span className="mt-1 block text-sm text-zinc-400">Choose captains, toss, and call alternating teams.</span>
+                        </span>
+                        <span className="text-xl text-zinc-500" aria-hidden="true">&#8250;</span>
+                    </Link>
+
                     <Link
                         href="/tools/lineup-creator"
                         className="flex items-center gap-4 rounded-lg border border-white/10 bg-zinc-900/75 p-4 transition-colors hover:border-amber-400/50 hover:bg-zinc-900 focus-visible:outline-2 focus-visible:outline-amber-400"

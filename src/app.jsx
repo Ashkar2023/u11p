@@ -10,6 +10,7 @@ import { Stats } from "./pages/stats";
 import { Devtools } from "./pages/devtools";
 import { Tools } from "./pages/tools";
 import { LineupCreator } from "./pages/lineup-creator";
+import { CaptainsDraft } from "./pages/captains-draft";
 import { PaymentTracker } from "./pages/payment-tracker";
 import { PosterKit } from "./pages/poster-kit";
 import { isLocalHost } from "./utils/is-local-host";
@@ -78,6 +79,7 @@ const WebsiteApp = () => {
         <Route path="/players/:id" component={PlayerDetails} />
         <Route path="/stats" component={Stats} />
         <Route path="/tools/lineup-creator" component={LineupCreator} />
+        <Route path="/tools/captains-draft" component={CaptainsDraft} />
         <Route path="/tools/payment-tracker" component={PaymentTracker} />
         <Route path="/tools/poster-kit" component={PosterKit} />
         <Route path="/tools/broadcast" component={BroadcastConsoleRoute} />
